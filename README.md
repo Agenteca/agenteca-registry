@@ -2,7 +2,7 @@
 
 Official starter catalog of Agenteca, and its example package.
 
-> Status: 0.1.0. This repository is online and usable as a registry. The `ahub` command is not on npm yet: build it from [agenteca-cli](https://github.com/agenteca/agenteca-cli).
+> This repository is online and usable as a registry, with the [`ahub`](https://github.com/Agenteca/agenteca-cli) command: `npm install -g @agenteca/cli`. The full catalog is on [agenteca.org](https://agenteca.org), which `ahub` searches with no setup.
 
 ## Using it as a registry
 
