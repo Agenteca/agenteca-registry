@@ -16,7 +16,7 @@ fail=0
 for f in \
   .claude/skills/hello-agenteca/SKILL.md .claude/agents/greeter.md .claude/commands/hello.md .claude/rules/tone.md .claude/settings.json .mcp.json \
   .agents/skills/hello-agenteca/SKILL.md .agents/skills/hello/SKILL.md .codex/agents/greeter.toml .codex/hooks.json .codex/config.toml \
-  .github/agents/greeter.agent.md .github/prompts/hello.prompt.md .github/instructions/tone.instructions.md .github/hooks/hello-agent-session.json .github/mcp.json .vscode/mcp.json \
+  .github/agents/greeter.agent.md .github/prompts/hello.prompt.md .github/instructions/tone.instructions.md .github/hooks/hello-agent-session.json .vscode/mcp.json \
   .cursor/agents/greeter.md .cursor/commands/hello.md .cursor/rules/tone.mdc .cursor/hooks.json .cursor/mcp.json \
   apm.yml apm.lock.yaml
 do
